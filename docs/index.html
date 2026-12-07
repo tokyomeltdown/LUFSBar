@@ -58,10 +58,10 @@ a{color:inherit;text-decoration:none}
 .head{padding:72px 0 32px;display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
 .head h1{font-size:clamp(40px,6vw,64px);line-height:1;font-weight:700;letter-spacing:-.035em;margin-top:14px}
 .head p{color:var(--sub);font-size:clamp(17px,2vw,19px);margin-top:14px;max-width:32em}
-/* The popover hangs from the top edge, as it does from the menu bar. The shot
-   is cut to the popover's own shape; the shadow stands in for the system's. */
+/* The shot is cut to the popover's own shape, arrow included; the shadow
+   stands in for the system's. */
 .shot{margin:0}
-.stage{background:var(--stage);border-radius:14px;box-shadow:0 0 0 1px var(--line);display:flex;justify-content:center;padding:0 20px 56px;overflow:hidden}
+.stage{background:var(--stage);border-radius:14px;box-shadow:0 0 0 1px var(--line);display:flex;justify-content:center;padding:28px 20px 48px;overflow:hidden}
 .stage img{display:block;width:100%;max-width:360px;height:auto;filter:drop-shadow(0 0 .5px rgba(0,0,0,.28)) drop-shadow(0 16px 32px rgba(0,0,0,.14))}
 
 /* ---------------- description beside the download box ---------------- */
@@ -100,7 +100,7 @@ footer a:hover{color:var(--ink)}
   .top .inner{padding:10px 16px}
   .head .cta{width:100%}
   .head .cta .btn{width:100%}
-  .stage{padding:0 10px 32px}
+  .stage{padding:20px 10px 32px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
@@ -126,7 +126,7 @@ footer a:hover{color:var(--ink)}
 </section>
 
 <figure class="shot">
-  <div class="stage"><img src="img/popover.png" width="572" height="664" decoding="async" alt="The LUFSBar popover: Momentary −13.5, Short-term −14.1 and Integrated −14.9 LUFS, True Peak −2.9 dBTP, each beside its difference from a saved reference, and the streaming forecast: Apple Music −1.1 dB, Spotify and YouTube OK"></div>
+  <div class="stage"><img src="img/popover.png" width="572" height="668" decoding="async" alt="The LUFSBar popover: Momentary −13.5, Short-term −14.1 and Integrated −14.9 LUFS, True Peak −2.9 dBTP, each beside its difference from a saved reference, and the streaming forecast: Apple Music −1.1 dB, Spotify and YouTube OK"></div>
 </figure>
 
 <div class="body">
